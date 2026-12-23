@@ -1,6 +1,10 @@
-### Hi, I'm Jason 👋
+### Hi, I'm Iason (Jason) Zakynthinos 👋
 
-ECE student at NTUA (Athens). I work on systems and performance: infrastructure, low-latency software, memory hierarchies and GPU efficiency. Co-founder/CTO building energy and derivatives infrastructure.
+ECE student at NTUA (Athens). I work on systems and performance: infrastructure, low-latency software, memory hierarchies and GPU efficiency. Co-founder and systems engineer at an early-stage startup, building energy and derivatives infrastructure.
+
+**Research**
+- Diploma thesis on safely reusing earlier executions in shell programs and AI-agent workflows (NTUA, with the ATLAS Lab at Brown University)
+- [AI versus physician decision-making in acute heart failure](https://doi.org/10.1093/ehjdh/ztag169), European Heart Journal – Digital Health, 2026
 
 **Systems and performance**
 - [Iron-Ledger](https://github.com/Zajason/Iron-Ledger): crash-consistent, event-sourced double-entry ledger in C++20, with a power-loss fault-injection harness
@@ -20,4 +24,4 @@ ECE student at NTUA (Athens). I work on systems and performance: infrastructure,
 - [Xenia](https://github.com/Zajason/xenia-ai-rental-management-platform): event-driven operations platform for short-term rentals
 - [Forge](https://github.com/Zajason/Forge-Triathlete-Companion-App): training decision engine for triathletes
 
-Languages and tools: C++, Python, TypeScript, PostgreSQL, Docker.
+Languages and tools: C++, Python, CUDA, OpenMP, Intel Pin, TypeScript, PostgreSQL, Docker.
